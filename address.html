@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Address Section</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f9f9f9;
+      margin: 0;
+      padding: 0;
+    }
+
+    section {
+      background: #222;
+      color: #fff;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 30px;
+    }
+
+    .address-container {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .address-box {
+      background: #333;
+      padding: 20px;
+      border-radius: 12px;
+      width: 260px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease;
+    }
+
+    .address-box:hover {
+      transform: translateY(-8px);
+    }
+
+    .address-box i {
+      font-size: 2rem;
+      color: #ff9800;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .address-box h3 {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+      color: #ff9800;
+    }
+
+    .address-box p {
+      font-size: 0.95rem;
+      line-height: 1.5;
+      color: #ddd;
+    }
+  </style>
+
+  <!-- Font Awesome CDN for Icons -->
+  <script src="https://kit.fontawesome.com/yourcode.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <section id="address">
+    <h2>Contact Me</h2>
+    <div class="address-container">
+      
+      <div class="address-box">
+        <i class="fas fa-map-marker-alt"></i>
+        <h3>Address</h3>
+        <p>Velacherry,vijayanagar,<br>Chennai, India</p>
+      </div>
+
+      <div class="address-box">
+        <i class="fas fa-phone-alt"></i>
+        <h3>Phone</h3>
+        <p>+91 7904452532</p>
+      </div>
+
+      <div class="address-box">
+        <i class="fas fa-envelope"></i>
+        <h3>Email</h3>
+        <p>apandiyan162@gmail.com</p>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>
